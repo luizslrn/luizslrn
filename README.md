@@ -1,16 +1,21 @@
-## Hi there 👋
+### Olá, sou o Luiz
 
-<!--
-**luizslrn/luizslrn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Faço entregas (iFood/Uber) de bike e, nas horas livres, estou aprendendo Python e construindo ferramentas pra resolver problemas reais. Também curso Mecânica no IFSUL.
 
-Here are some ideas to get you started:
+- Estudando Python de forma estruturada: fundamentos, estruturas de dados, projetos práticos, POO
+- Construindo aplicações com regras de negócio reais (validação, persistência em SQLite, boas práticas de segurança como proteção contra SQL Injection)
+- Também desenvolvi uma calculadora de ganhos pra acompanhar meu trabalho como entregador
+- Já trabalhei com automação de processos usando UiPath
+- Cursando Mecânica no IFSUL
+- Sempre aberto a trocar ideia sobre código, aprendizado e projetos pequenos que resolvem problemas do dia a dia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Projetos em destaque
+
+- **Sistema de Gestão de Estoque** — Projeto em Python com POO e SQLite, com validação de regras de negócio (estoque não pode ficar negativo, alertas de reposição) e código protegido contra SQL Injection
+
+#### Atualmente estudando
+
+`Python` `SQLite` `Git/GitHub`
+
+---
+Fico por aqui, sinta-se à vontade pra dar uma olhada nos repositórios fixados.
